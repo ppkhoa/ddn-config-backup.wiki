@@ -6,7 +6,7 @@ Any changes for each version will be listed as: Version x.x.x (committer)
 
 **Version 3.0.3 (KP):**
 
-	Added timezone settings conversion RHEL6 -> 7, should set correct timezone after restore.
+	Added timezone settings conversion RHEL6 -> 7, should set correct timezone after restore. (Issue #3)
 	Added more description for SSH key scan
 	Prepping for some major changes.
 
