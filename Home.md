@@ -23,7 +23,7 @@ Any changes for each version will be listed as: Version x.x.x (committer). Lates
 	Included SSH key hosts scan in restore operation
 	Fixed GPFS restore creating extra folders
 
-**Version 3.0.1 (KP): Commit [e3ee89f](https://github.com/ppkhoa/gs-config-backup/commit/e3ee89f66a01ea08d71eb0c920587a5db96de350**
+**Version 3.0.1 (KP): Commit [e3ee89f](https://github.com/ppkhoa/gs-config-backup/commit/e3ee89f66a01ea08d71eb0c920587a5db96de350)**
 
 	Removed restore archive placement requirements.
 
@@ -35,11 +35,12 @@ Any changes for each version will be listed as: Version x.x.x (committer). Lates
 	Added setting hostname after restore
 	Improved parameters detection
 
-**Version 2.4 (KP): Commit [ac37d78](https://github.com/ppkhoa/gs-config-backup/commit/ac37d78be68e4c205d8c4b71f35d0d6363fcf13d)** 
+**Version 2.4 (KP): First Commit [ac37d78](https://github.com/ppkhoa/gs-config-backup/commit/ac37d78be68e4c205d8c4b71f35d0d6363fcf13d)** 
 
+	Completed migration to GitHub
 	Added colors! (green = success, yellow = info, orange = warning, red = error)
 
-**Version 2.3.1 (KP):** 
+**Version 2.3.1 (KP): (No commit prior to this version)** 
 
 	Simplify untar and cleanup operation
 	Changed recovery name from .bak to .ddnbak to prevent deleting user's files
