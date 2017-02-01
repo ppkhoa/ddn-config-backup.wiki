@@ -2,7 +2,9 @@ Welcome to the gs-config-backup wiki!
 
 # Changelogs:
 
-Any changes for each version will be listed as: <Version x.x.x (committer): Commit [commit SHA]>
+Any changes for each version will be listed as: 
+
+	Version x.x.x (committer initials): Commit [commit SHA]
 
 Latest version in changelogs should always be linked to latest commit.
 
