@@ -4,18 +4,18 @@ Welcome to the gs-config-backup wiki!
 
 Any changes for each version will be listed as: Version x.x.x (committer). Latest version in changelogs should always be linked to latest commit.
 
-**Version 3.0.4 (KP): Commit 000ccbfcf8ac2019a18f4f3034e0a961e0b44be6** 
+**Version 3.0.4 (KP): Commit [000ccbf](https://github.com/ppkhoa/gs-config-backup/commit/000ccbfcf8ac2019a18f4f3034e0a961e0b44be6)** 
 
 	Added more and smarter checks for user input for restore operation
 	More preparation for upcoming changes
 
-**Version 3.0.3 (KP):**
+**Version 3.0.3 (KP): Commit [ee83b68](https://github.com/ppkhoa/gs-config-backup/commit/ee83b68c2ce037ad3a80dc998d3930c8e49fa9e1)**
 
 	Added timezone settings conversion RHEL6 -> 7, should set correct timezone after restore. (Issue #3)
 	Added more description for SSH key scan
 	Prepping for some major changes.
 
-**Version 3.0.2 (KP):**
+**Version 3.0.2 (KP): Commit [8085de4](https://github.com/ppkhoa/gs-config-backup/commit/8085de460aceeb253b6c771985cf5d213d4c3562)**
 
 	Removed redundant commands
 	Replaced cp operation with rsync for GPFS configuration backup and exclude AFM mount (Issue #1)
@@ -23,11 +23,11 @@ Any changes for each version will be listed as: Version x.x.x (committer). Lates
 	Included SSH key hosts scan in restore operation
 	Fixed GPFS restore creating extra folders
 
-**Version 3.0.1 (KP):**
+**Version 3.0.1 (KP): Commit [e3ee89f](https://github.com/ppkhoa/gs-config-backup/commit/e3ee89f66a01ea08d71eb0c920587a5db96de350**
 
 	Removed restore archive placement requirements.
 
-**Version 3.0 (KP):** 
+**Version 3.0 (KP): Commit [05447b2](https://github.com/ppkhoa/gs-config-backup/commit/05447b20eab1beb60735333b4f2ca5c165da6c58)** 
 
 	Added SSH Key scan
 	Added host keys backup/restore (could pose security risk, might need to be reconsidered)
@@ -35,7 +35,7 @@ Any changes for each version will be listed as: Version x.x.x (committer). Lates
 	Added setting hostname after restore
 	Improved parameters detection
 
-**Version 2.4 (KP):** 
+**Version 2.4 (KP): Commit [ac37d78](https://github.com/ppkhoa/gs-config-backup/commit/ac37d78be68e4c205d8c4b71f35d0d6363fcf13d)** 
 
 	Added colors! (green = success, yellow = info, orange = warning, red = error)
 
