@@ -1,0 +1,58 @@
+Welcome to the gs-config-backup wiki!
+
+# Changelogs:
+
+Any changes for each version will be listed as: Version x.x.x (committer)
+
+**Version 3.0.3 (KP):**
+	Added timezone settings conversion RHEL6 -> 7, should set correct timezone after restore.
+	Added more description for SSH key scan
+	Prepping for some major changes.
+
+**Version 3.0.2 (KP):**
+	Removed redundant commands
+	Replaced cp operation with rsync for GPFS configuration backup and exclude AFM mount (Issue #1)
+	Fixed SSH key restore, now with proper permissions (Issue #2)
+	Included SSH key hosts scan in restore operation
+	Fixed GPFS restore creating extra folders
+
+**Version 3.0.1 (KP):**
+	Removed restore archive placement requirements.
+
+**Version 3.0 (KP):** 
+	Added SSH Key scan
+	Added host keys backup/restore (could pose security risk, might need to be reconsidered)
+	Fixed permissions for host keys
+	Added setting hostname after restore
+	Improved parameters detection
+
+**Version 2.4 (KP):** 
+	Added colors! (green = success, yellow = info, orange = warning, red = error)
+
+**Version 2.3.1 (KP):** 
+	Simplify untar and cleanup operation
+	Changed recovery name from .bak to .ddnbak to prevent deleting user's files
+
+**Version 2.3 (KP):** 
+	Simplify restore input check
+	Added more description for restore procedure
+	Changed recovery archive action from mv to cp for improve redundancy.
+
+**Version 2.2 (KP):** 
+	Minor fixes for messages
+
+**Version 2.1 (KP):** 
+	Added cleanup option for deleting backed up files post-restore
+ 	Added checks to prevent wiping the whole system
+
+**Version 2.0 (KP):** 
+	Added backup option
+	Added help section
+
+**Version 1.1 (KP):** 
+	Added more files to backup
+	Added document only section
+	Simplified backup directory creation
+
+**Version 1.0 (KP):** 
+	Initial release
