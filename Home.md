@@ -2,7 +2,9 @@ Welcome to the gs-config-backup wiki!
 
 # Changelogs:
 
-Any changes for each version will be listed as: Version x.x.x (committer). Latest version in changelogs should always be linked to latest commit.
+Any changes for each version will be listed as: <Version x.x.x (committer): Commit [commit SHA]>
+
+Latest version in changelogs should always be linked to latest commit.
 
 **Version 3.0.4 (KP): Commit [000ccbf](https://github.com/ppkhoa/gs-config-backup/commit/000ccbfcf8ac2019a18f4f3034e0a961e0b44be6)** 
 
