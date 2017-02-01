@@ -2,7 +2,12 @@ Welcome to the gs-config-backup wiki!
 
 # Changelogs:
 
-Any changes for each version will be listed as: Version x.x.x (committer)
+Any changes for each version will be listed as: Version x.x.x (committer). Latest version in changelogs should always be linked to latest commit.
+
+**Version 3.0.4 (KP): Commit 000ccbfcf8ac2019a18f4f3034e0a961e0b44be6** 
+
+	Added more and smarter checks for user input for restore operation
+	More preparation for upcoming changes
 
 **Version 3.0.3 (KP):**
 
